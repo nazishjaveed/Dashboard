@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Premium Hosting Dashboard</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fa-solid fa-server"></i>
+                    <span>HOSTILICA</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li class="has-dropdown"><a href="#"><i class="fa-solid fa-globe"></i> Domains <i class="fa-solid fa-chevron-down arrow"></i></a></li>
+                    <li class="active"><a href="#"><i class="fa-solid fa-bolt"></i> My Services</a></li>
+                    <li><a href="#"><i class="fa-solid fa-file-invoice-dollar"></i> Billing</a></li>
+                    <li class="has-dropdown"><a href="#"><i class="fa-solid fa-message"></i> Support <i class="fa-solid fa-chevron-down arrow"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-cart-shopping"></i> View Cart</a></li>
+                    <li><a href="#"><i class="fa-solid fa-link"></i> Affiliate</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <ul class="footer-links">
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+                <p class="copyright">Copyright © 2023 HOSTILICA.</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <div class="main-wrapper">
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search our knowledgebase...">
+                    <span class="shortcut-badge"><i class="fa-brands fa-apple"></i> F</span>
+                </div>
+                
+                <div class="header-actions">
+                    <button class="cta-btn">Add a Website</button>
+                    <button class="notification-btn"><i class="fa-regular fa-bell"></i><span class="dot"></span></button>
+                    <div class="user-profile">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="User Profile">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <main class="content">
+                <div class="breadcrumb">
+                    Portal Home > Client Area > My Products & Services > <span>Product Details</span>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Package / Domain Card -->
+                    <div class="card package-card">
+                        <div class="card-header">
+                            <div class="icon-box"><i class="fa-solid fa-download"></i></div>
+                            <h3>PACKAGE / DOMAIN</h3>
+                        </div>
+                        <div class="package-details">
+                            <p class="subtitle">Web Hosting</p>
+                            <h2>PROFESSIONAL</h2>
+                            <a href="#" class="url">www.unistudio.co</a>
+                            <button class="btn btn-primary">Visite Website <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Usage Statistics Card -->
+                    <div class="card usage-card">
+                        <div class="card-header space-between">
+                            <div class="header-left">
+                                <div class="icon-box"><i class="fa-solid fa-chart-column"></i></div>
+                                <h3>USAGE STATESTICS</h3>
+                            </div>
+                            <button class="icon-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                        </div>
+                        
+                        <div class="charts-container">
+                            <div class="chart-item">
+                                <div class="circular-progress yellow-progress">
+                                    <svg viewBox="0 0 36 36" class="circular-chart yellow">
+                                        <path class="circle-bg"
+                                            d="M18 2.0845
+                                            a 15.9155 15.9155 0 0 1 0 31.831
+                                            a 15.9155 15.9155 0 0 1 0 -31.831"
+                                        />
+                                        <path class="circle"
+                                            stroke-dasharray="75, 100"
+                                            d="M18 2.0845
+                                            a 15.9155 15.9155 0 0 1 0 31.831
+                                            a 15.9155 15.9155 0 0 1 0 -31.831"
+                                        />
+                                        <text x="18" y="20.35" class="percentage">75</text>
+                                    </svg>
+                                </div>
+                                <div class="chart-info">
+                                    <h4>Disc Usage</h4>
+                                    <p>76800 M / 102400 M</p>
+                                </div>
+                            </div>
+
+                            <div class="chart-item">
+                                <div class="circular-progress dark-progress">
+                                    <svg viewBox="0 0 36 36" class="circular-chart dark">
+                                        <path class="circle-bg"
+                                            d="M18 2.0845
+                                            a 15.9155 15.9155 0 0 1 0 31.831
+                                            a 15.9155 15.9155 0 0 1 0 -31.831"
+                                        />
+                                        <path class="circle"
+                                            stroke-dasharray="25, 100"
+                                            d="M18 2.0845
+                                            a 15.9155 15.9155 0 0 1 0 31.831
+                                            a 15.9155 15.9155 0 0 1 0 -31.831"
+                                        />
+                                        <text x="18" y="20.35" class="percentage">25</text>
+                                    </svg>
+                                </div>
+                                <div class="chart-info">
+                                    <h4>Bandwidth Usage</h4>
+                                    <p>25600 M / 102400 M</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="update-time">Last Updated Friday, December 29th, 2023 (13:55)</p>
+                    </div>
+
+                    <!-- Quick Shortcuts Card -->
+                    <div class="card shortcuts-card">
+                        <div class="card-header space-between">
+                            <div class="header-left">
+                                <div class="icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                                <h3>QUICK SHORTCUTS</h3>
+                            </div>
+                            <button class="icon-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                        </div>
+                        
+                        <div class="shortcuts-grid">
+                            <div class="shortcut-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>Email Accounts</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <i class="fa-solid fa-share"></i>
+                                <span>Forwarders</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <i class="fa-solid fa-reply-all"></i>
+                                <span>Autoresponders</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <i class="fa-regular fa-folder-open"></i>
+                                <span>File Manager</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+                                <span>Backup</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <div class="sub-icon">sub.</div>
+                                <span>Subdomains</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <div class="com-icon">.com<span>+</span></div>
+                                <span>Addon Domains</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <i class="fa-solid fa-database"></i>
+                                <span>Databases</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actions Panel -->
+                    <div class="card actions-card">
+                        <div class="card-header">
+                            <div class="icon-box"><i class="fa-solid fa-sliders"></i></div>
+                            <h3>ACTIONS</h3>
+                        </div>
+                        
+                        <div class="actions-list">
+                            <a href="#" class="action-btn active">
+                                <div class="action-left">
+                                    <i class="fa-solid fa-gear"></i>
+                                    <span>Log in to cPanel</span>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="#" class="action-btn">
+                                <div class="action-left">
+                                    <i class="fa-solid fa-envelope-open-text"></i>
+                                    <span>Log in to Webmail</span>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="#" class="action-btn">
+                                <div class="action-left">
+                                    <i class="fa-solid fa-lock"></i>
+                                    <span>Change Password</span>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="#" class="action-btn">
+                                <div class="action-left">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                    <span>Request Cancellation</span>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
